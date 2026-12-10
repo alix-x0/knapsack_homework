@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-09T23:05:13.846675+01:00",
+  "cpu_model": "Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz",
+  "cpu_physical_cores": 4,
+  "cpu_logical_cores": 8,
+  "total_ram_bytes": 16985317376,
+  "total_ram_gb": 15.82,
+  "available_ram_bytes": 2502602752,
+  "available_ram_gb": 2.33,
+  "os_name": "Windows",
+  "os_release": "10",
+  "os_version": "10.0.22621",
+  "os_platform": "Windows-10-10.0.22621-SP0",
+  "architecture": "AMD64",
+  "language": "Python",
+  "python_version": "3.11.9",
+  "python_implementation": "CPython",
+  "compiler": "N/A (pure Python; CPython built with MSC v.1938 64 bit (AMD64))"
+}
