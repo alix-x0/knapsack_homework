@@ -1,0 +1,376 @@
+algorithm,level,n,seed,W,best_value,time,peak_memory,status,optimality_gap,execution_note
+brute_force,easy,10,1,144,386,0.000205499993,20.1523,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,10,1,144,386,0.000340000028,20.2656,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,10,1,144,386,3.23000131e-05,20.3203,OK,,median of 5 repetitions (< 1s)
+greedy,easy,10,1,144,386,5.00003807e-06,20.3125,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,10,1,144,386,0.00026120001,20.3516,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,10,2,98,482,0.000212400046,20.4336,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,10,2,98,482,0.000291600008,20.3828,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,10,2,98,482,3.22999549e-05,20.0195,OK,,median of 5 repetitions (< 1s)
+greedy,easy,10,2,98,478,5.29998215e-06,20.2695,OK,0.829876,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,10,2,98,482,0.000217599969,20.4453,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,10,3,147,431,0.000218899979,20.2852,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,10,3,147,431,0.000285300019,20.0859,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,10,3,147,431,3.559998e-05,20.2773,OK,,median of 5 repetitions (< 1s)
+greedy,easy,10,3,147,431,5.39998291e-06,20.1406,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,10,3,147,431,0.000305499998,20.2891,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,10,4,85,353,0.00021040003,20.3945,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,10,4,85,353,0.000314100005,20.3125,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,10,4,85,353,3.42999701e-05,20.0586,OK,,median of 5 repetitions (< 1s)
+greedy,easy,10,4,85,342,5.40004112e-06,20.3867,OK,3.116147,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,10,4,85,353,0.000161100004,20.25,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,10,5,160,348,0.000215000007,20.2188,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,10,5,160,348,0.000251599995,20.2617,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,10,5,160,348,3.22000124e-05,20.0977,OK,,median of 5 repetitions (< 1s)
+greedy,easy,10,5,160,348,5.39998291e-06,20.0078,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,10,5,160,348,0.000308599963,20.1289,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,15,1,211,625,0.0254245,20.3477,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,15,1,211,625,0.00954629999,20.043,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,15,1,211,625,0.00020109996,20.1289,OK,,median of 5 repetitions (< 1s)
+greedy,easy,15,1,211,625,6.79999357e-06,20.207,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,15,1,211,625,0.000616200035,20.375,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,15,2,162,656,0.00703069998,20.4336,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,15,2,162,656,0.0094409,20.3594,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,15,2,162,656,0.000170100015,20.3359,OK,,median of 5 repetitions (< 1s)
+greedy,easy,15,2,162,624,6.69999281e-06,20.4805,OK,4.878049,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,15,2,162,656,0.000465499994,20.0938,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,15,3,220,604,0.00705289998,20.0547,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,15,3,220,604,0.0273394,20.3359,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,15,3,220,604,0.000210499973,20.4102,OK,,median of 5 repetitions (< 1s)
+greedy,easy,15,3,220,604,7.09999586e-06,20.3125,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,15,3,220,604,0.000853699981,20.3672,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,15,4,151,507,0.00725969998,20.2773,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,15,4,151,507,0.0127074,20.3789,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,15,4,151,507,0.000173299981,20.3672,OK,,median of 5 repetitions (< 1s)
+greedy,easy,15,4,151,507,6.69999281e-06,20.4297,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,15,4,151,507,0.000428700005,20.1875,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,15,5,212,551,0.0078507,20.1992,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,15,5,212,551,0.00929050002,20.1602,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,15,5,212,551,0.000201399962,20.3672,OK,,median of 5 repetitions (< 1s)
+greedy,easy,15,5,212,551,6.89999433e-06,20.2188,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,15,5,212,551,0.000599500025,20.5156,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,20,1,250,855,0.7089052,20.293,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,20,1,250,855,0.6969751,20.3789,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,20,1,250,855,0.00304670003,20.5781,OK,,median of 5 repetitions (< 1s)
+greedy,easy,20,1,250,855,8.40000575e-06,20.2617,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,20,1,250,855,0.00132400001,20.3945,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,20,2,205,840,0.8996828,20.2188,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,20,2,205,840,0.5362886,20.4453,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,20,2,205,840,0.00125510001,20.5977,OK,,median of 5 repetitions (< 1s)
+greedy,easy,20,2,205,840,8.90000956e-06,20.4141,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,20,2,205,840,0.00147700001,20.4688,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,20,3,294,806,0.8222715,20.25,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,20,3,294,806,0.900863,20.4844,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,20,3,294,806,0.00192910002,20.6406,OK,,median of 5 repetitions (< 1s)
+greedy,easy,20,3,294,806,8.90000956e-06,20.3164,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,20,3,294,806,0.00146599999,20.2461,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,20,4,203,783,0.8297967,20.2617,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,20,4,203,783,0.9992241,20.5742,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,20,4,203,783,0.00148560002,20.457,OK,,median of 5 repetitions (< 1s)
+greedy,easy,20,4,203,783,8.30000499e-06,20.4688,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,20,4,203,783,0.000860400032,20.043,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,20,5,280,765,0.7688236,20.3906,OK,,median of 5 repetitions (< 1s)
+backtracking,easy,20,5,280,765,0.8364701,20.3359,OK,,median of 5 repetitions (< 1s)
+divide_conquer,easy,20,5,280,765,0.00282260001,20.4102,OK,,median of 5 repetitions (< 1s)
+greedy,easy,20,5,280,765,8.8000088e-06,20.2734,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,20,5,280,765,0.00319210003,20.1797,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,25,1,339,1026,26.5990912,20.3672,OK,,single run (>= 1s)
+backtracking,easy,25,1,339,1026,13.1573292,20.3398,OK,,single run (>= 1s)
+divide_conquer,easy,25,1,339,1026,0.00884999998,23.5586,OK,,median of 5 repetitions (< 1s)
+greedy,easy,25,1,339,1016,1.06999651e-05,20.457,OK,0.974659,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,25,1,339,1026,0.00170120003,20.2188,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,25,2,268,987,8.1452952,20.4375,OK,,single run (>= 1s)
+backtracking,easy,25,2,268,987,9.6994838,20.4922,OK,,single run (>= 1s)
+divide_conquer,easy,25,2,268,987,0.00918589998,23.0859,OK,,median of 5 repetitions (< 1s)
+greedy,easy,25,2,268,970,9.89995897e-06,20.4258,OK,1.722391,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,25,2,268,987,0.00141859998,20.2227,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,25,3,374,1052,8.6018448,20.4336,OK,,single run (>= 1s)
+backtracking,easy,25,3,374,1052,8.7067247,20.1797,OK,,single run (>= 1s)
+divide_conquer,easy,25,3,374,1052,0.0114771,22.8672,OK,,median of 5 repetitions (< 1s)
+greedy,easy,25,3,374,1027,1.28000393e-05,20.5117,OK,2.376426,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,25,3,374,1052,0.0019339,20.2109,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,25,4,259,932,8.1464263,20.1758,OK,,single run (>= 1s)
+backtracking,easy,25,4,259,932,8.9315598,20.168,OK,,single run (>= 1s)
+divide_conquer,easy,25,4,259,932,0.00909050001,23.3086,OK,,median of 5 repetitions (< 1s)
+greedy,easy,25,4,259,932,1.13999704e-05,20.0586,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,25,4,259,932,0.00149610004,20.168,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,25,5,325,856,8.3960988,20.1016,OK,,single run (>= 1s)
+backtracking,easy,25,5,325,856,8.2514702,20.25,OK,,single run (>= 1s)
+divide_conquer,easy,25,5,325,856,0.00944330002,23.0312,OK,,median of 5 repetitions (< 1s)
+greedy,easy,25,5,325,856,1.03999628e-05,20.4414,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,25,5,325,856,0.00172070001,20.2891,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,30,1,388,1326,270.862397,20.4883,OK,,single run (>= 1s)
+backtracking,easy,30,1,388,1326,287.814513,20.2695,OK,,single run (>= 1s)
+divide_conquer,easy,30,1,388,1326,0.0573394,36.4688,OK,,median of 5 repetitions (< 1s)
+greedy,easy,30,1,388,1322,1.1999975e-05,20.4648,OK,0.301659,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,30,1,388,1326,0.00237579999,20.2539,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,30,2,328,1244,285.643535,20.4258,OK,,single run (>= 1s)
+backtracking,easy,30,2,328,1244,305.915598,20.0469,OK,,single run (>= 1s)
+divide_conquer,easy,30,2,328,1244,0.055994,36.4219,OK,,median of 5 repetitions (< 1s)
+greedy,easy,30,2,328,1230,1.18000316e-05,20.2656,OK,1.125402,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,30,2,328,1244,0.0024382,20.5742,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,30,3,442,1174,276.915814,20.3672,OK,,single run (>= 1s)
+backtracking,easy,30,3,442,1174,279.871785,20.2461,OK,,single run (>= 1s)
+divide_conquer,easy,30,3,442,1174,0.0665147,36.8906,OK,,median of 5 repetitions (< 1s)
+greedy,easy,30,3,442,1169,1.17000309e-05,20.4727,OK,0.425894,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,30,3,442,1174,0.00282479997,20.2383,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,30,4,318,1161,282.577741,20.0781,OK,,single run (>= 1s)
+backtracking,easy,30,4,318,1161,307.853608,20.3242,OK,,single run (>= 1s)
+divide_conquer,easy,30,4,318,1161,0.0618833,36.3125,OK,,median of 5 repetitions (< 1s)
+greedy,easy,30,4,318,1158,1.18000316e-05,20.3867,OK,0.258398,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,30,4,318,1161,0.00204330002,20.5312,OK,,median of 5 repetitions (< 1s)
+brute_force,easy,30,5,395,1054,295.622722,20.4023,OK,,single run (>= 1s)
+backtracking,easy,30,5,395,1054,332.848656,20.1211,OK,,single run (>= 1s)
+divide_conquer,easy,30,5,395,1054,0.0656854,36.6953,OK,,median of 5 repetitions (< 1s)
+greedy,easy,30,5,395,1051,1.20999757e-05,20.0781,OK,0.28463,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,easy,30,5,395,1054,0.00288160006,20.2969,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,35,1,6126,,,,TIMEOUT,,exceeded timeout limit (1800s)
+backtracking,medium,35,1,6126,7163,692.822888,20.3711,OK,,single run (>= 1s)
+divide_conquer,medium,35,1,6126,7163,0.3709602,94.9102,OK,,median of 5 repetitions (< 1s)
+greedy,medium,35,1,6126,6774,1.40000484e-05,20.293,OK,5.430685,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,35,1,6126,7163,0.0565413,24.1016,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,35,2,5553,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,35,2,5553,6627,589.523712,20.3203,OK,,single run (>= 1s)
+divide_conquer,medium,35,2,5553,6627,0.5353059,110.2969,OK,,median of 5 repetitions (< 1s)
+greedy,medium,35,2,5553,6627,1.41999917e-05,20.3672,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,35,2,5553,6627,0.0589538,24.4297,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,35,3,5436,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,35,3,5436,6668,583.958289,20.2031,OK,,single run (>= 1s)
+divide_conquer,medium,35,3,5436,6668,0.3812793,95.6562,OK,,median of 5 repetitions (< 1s)
+greedy,medium,35,3,5436,6668,1.4499994e-05,20.1133,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,35,3,5436,6668,0.0484361,24.5977,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,35,4,5395,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,35,4,5395,6390,715.385627,20.1133,OK,,single run (>= 1s)
+divide_conquer,medium,35,4,5395,6390,0.8705593,103.293,OK,,median of 5 repetitions (< 1s)
+greedy,medium,35,4,5395,6390,1.41000492e-05,20.3398,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,35,4,5395,6390,0.0596517,24.2695,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,35,5,4827,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,35,5,4827,5872,518.843775,20.4609,OK,,single run (>= 1s)
+divide_conquer,medium,35,5,4827,5872,0.4958572,110.7383,OK,,median of 5 repetitions (< 1s)
+greedy,medium,35,5,4827,5851,1.45999948e-05,20.3633,OK,0.357629,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,35,5,4827,5872,0.0434888,23.8984,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,40,1,6755,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,40,1,6755,,,,TIMEOUT,,exceeded timeout limit (1800s)
+divide_conquer,medium,40,1,6755,8062,2.1614534,463.4219,OK,,single run (>= 1s)
+greedy,medium,40,1,6755,8062,1.63000077e-05,20.4062,OK,0.0,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,40,1,6755,8062,0.1015597,25.6914,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,40,2,6419,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,40,2,6419,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,40,2,6419,7711,2.9016849,487.5234,OK,,single run (>= 1s)
+greedy,medium,40,2,6419,7630,1.60000054e-05,20.4883,OK,1.050447,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,40,2,6419,7711,0.0647853,26.0586,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,40,3,6325,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,40,3,6325,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,40,3,6325,7718,2.3656301,486.2344,OK,,single run (>= 1s)
+greedy,medium,40,3,6325,7710,1.73000153e-05,20.25,OK,0.103654,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,40,3,6325,7718,0.0629337,25.8594,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,40,4,5983,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,40,4,5983,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,40,4,5983,7075,2.4101374,489.1367,OK,,single run (>= 1s)
+greedy,medium,40,4,5983,7037,1.61000062e-05,20.3242,OK,0.537102,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,40,4,5983,7075,0.0596136,25.2539,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,40,5,5625,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,40,5,5625,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,40,5,5625,6780,2.5327565,487.7461,OK,,single run (>= 1s)
+greedy,medium,40,5,5625,6684,1.65000092e-05,20.0664,OK,1.415929,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,40,5,5625,6780,0.0555321,25.0586,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,50,1,8599,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,50,1,8599,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,50,1,8599,10216,789.217288,10960.75,OK,,single run (>= 1s)
+greedy,medium,50,1,8599,10108,1.97000336e-05,20.2109,OK,1.057165,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,50,1,8599,10216,0.1059608,29.7695,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,50,2,8174,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,50,2,8174,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,50,2,8174,9799,1522.26953,11345.0312,OK,,single run (>= 1s)
+greedy,medium,50,2,8174,9650,1.99999777e-05,20.3867,OK,1.520563,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,50,2,8174,9799,0.1017519,29.7656,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,50,3,8348,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,50,3,8348,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,50,3,8348,10016,628.078539,11464.3008,OK,,single run (>= 1s)
+greedy,medium,50,3,8348,9914,1.96000328e-05,20.1484,OK,1.018371,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,50,3,8348,10016,0.1004616,29.6445,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,50,4,7410,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,50,4,7410,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,50,4,7410,,,,TIMEOUT,,exceeded timeout limit (1800s)
+greedy,medium,50,4,7410,8795,1.96999754e-05,20.2852,OK,0.26083,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,50,4,7410,8818,0.0845089,28.8438,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,50,5,7191,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,50,5,7191,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,50,5,7191,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,50,5,7191,8420,2.00999784e-05,20.4609,OK,2.195377,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,50,5,7191,8609,0.0858596,28.4922,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,100,1,16273,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,100,1,16273,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,100,1,16273,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,100,1,16273,19452,3.96000105e-05,20.5078,OK,1.098231,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,100,1,16273,19668,0.3881458,59.1641,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,100,2,15943,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,100,2,15943,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,100,2,15943,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,100,2,15943,19016,4.16000257e-05,20.2539,OK,0.382419,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,100,2,15943,19089,0.3883117,58.2305,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,100,3,15848,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,100,3,15848,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,100,3,15848,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,100,3,15848,19154,3.9400009e-05,20.3477,OK,0.078251,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,100,3,15848,19169,0.3954639,57.0195,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,100,4,14001,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,100,4,14001,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,100,4,14001,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,100,4,14001,16958,4.51999949e-05,20.543,OK,0.076601,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,100,4,14001,16971,0.3380252,54.4453,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,100,5,13566,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,100,5,13566,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,100,5,13566,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,100,5,13566,16553,5.69999684e-05,20.1523,OK,0.808965,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,100,5,13566,16688,0.3219917,53.082,OK,,median of 5 repetitions (< 1s)
+brute_force,medium,200,1,31831,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,200,1,31831,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,200,1,31831,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,200,1,31831,37789,8.49000062e-05,20.3008,OK,0.132139,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,200,1,31831,37839,1.6006407,164.1836,OK,,single run (>= 1s)
+brute_force,medium,200,2,30498,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,200,2,30498,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,200,2,30498,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,200,2,30498,36590,9.08000511e-05,20.1797,OK,0.043709,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,200,2,30498,36606,1.4985956,159.0703,OK,,single run (>= 1s)
+brute_force,medium,200,3,30193,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,200,3,30193,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,200,3,30193,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,200,3,30193,36776,8.5800013e-05,20.1797,OK,0.065217,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,200,3,30193,36800,1.4386974,162.4805,OK,,single run (>= 1s)
+brute_force,medium,200,4,28960,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,200,4,28960,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,200,4,28960,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,200,4,28960,35117,8.77000275e-05,20.5508,OK,0.173404,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,200,4,28960,35178,1.5224507,158.1875,OK,,single run (>= 1s)
+brute_force,medium,200,5,29302,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,200,5,29302,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,200,5,29302,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,200,5,29302,35641,8.60999571e-05,20.4297,OK,0.042069,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,200,5,29302,35656,1.5198409,162.125,OK,,single run (>= 1s)
+brute_force,medium,500,1,80153,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,500,1,80153,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,500,1,80153,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,500,1,80153,95192,0.000244399998,20.1562,OK,0.008403,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,500,1,80153,95200,12.1295849,946.3594,OK,,single run (>= 1s)
+brute_force,medium,500,2,75449,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,500,2,75449,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,500,2,75449,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,500,2,75449,90783,0.000246900017,20.5273,OK,0.027531,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,500,2,75449,90808,11.2829601,910.0234,OK,,single run (>= 1s)
+brute_force,medium,500,3,75757,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,500,3,75757,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,500,3,75757,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,500,3,75757,92028,0.000249399978,20.2383,OK,0.036932,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,500,3,75757,92062,11.3789687,924.793,OK,,single run (>= 1s)
+brute_force,medium,500,4,75830,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,500,4,75830,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,500,4,75830,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,500,4,75830,91634,0.000246000011,20.2227,OK,0.042543,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,500,4,75830,91673,11.4687604,922.8242,OK,,single run (>= 1s)
+brute_force,medium,500,5,72848,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=35
+backtracking,medium,500,5,72848,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=40
+divide_conquer,medium,500,5,72848,,,,TIMEOUT,,skipped due to previous TIMEOUT at n=50
+greedy,medium,500,5,72848,88973,0.000279399974,20.2461,OK,0.020227,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,medium,500,5,72848,88991,11.0729299,896.5586,OK,,single run (>= 1s)
+brute_force,hard,100,1,27122328,,,,TIMEOUT,,skipped: brute_force at n=100 exceeds 1800s limit
+backtracking,hard,100,1,27122328,,,,TIMEOUT,,skipped: backtracking at n=100 exceeds 1800s limit
+divide_conquer,hard,100,1,27122328,,,,TIMEOUT,,skipped: divide_conquer at n=100 exceeds 1800s limit
+greedy,hard,100,1,27122328,26859487,4.1799969e-05,20.6445,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,100,1,27122328,,,,MEMOUT,,MEMOUT guard: ~94048.3 MiB > 8922.6 MiB limit
+brute_force,hard,100,2,27428758,,,,TIMEOUT,,skipped: brute_force at n=100 exceeds 1800s limit
+backtracking,hard,100,2,27428758,,,,TIMEOUT,,skipped: backtracking at n=100 exceeds 1800s limit
+divide_conquer,hard,100,2,27428758,,,,TIMEOUT,,skipped: divide_conquer at n=100 exceeds 1800s limit
+greedy,hard,100,2,27428758,26897743,4.22000303e-05,20.5586,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,100,2,27428758,,,,MEMOUT,,MEMOUT guard: ~95110.9 MiB > 8924.2 MiB limit
+brute_force,hard,100,3,27590826,,,,TIMEOUT,,skipped: brute_force at n=100 exceeds 1800s limit
+backtracking,hard,100,3,27590826,,,,TIMEOUT,,skipped: backtracking at n=100 exceeds 1800s limit
+divide_conquer,hard,100,3,27590826,,,,TIMEOUT,,skipped: divide_conquer at n=100 exceeds 1800s limit
+greedy,hard,100,3,27590826,27171939,4.28000349e-05,20.5391,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,100,3,27590826,,,,MEMOUT,,MEMOUT guard: ~95672.8 MiB > 8920.6 MiB limit
+brute_force,hard,100,4,25086276,,,,TIMEOUT,,skipped: brute_force at n=100 exceeds 1800s limit
+backtracking,hard,100,4,25086276,,,,TIMEOUT,,skipped: backtracking at n=100 exceeds 1800s limit
+divide_conquer,hard,100,4,25086276,,,,TIMEOUT,,skipped: divide_conquer at n=100 exceeds 1800s limit
+greedy,hard,100,4,25086276,24509822,4.23999736e-05,20.5078,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,100,4,25086276,,,,MEMOUT,,MEMOUT guard: ~86988.2 MiB > 8887.8 MiB limit
+brute_force,hard,100,5,24605823,,,,TIMEOUT,,skipped: brute_force at n=100 exceeds 1800s limit
+backtracking,hard,100,5,24605823,,,,TIMEOUT,,skipped: backtracking at n=100 exceeds 1800s limit
+divide_conquer,hard,100,5,24605823,,,,TIMEOUT,,skipped: divide_conquer at n=100 exceeds 1800s limit
+greedy,hard,100,5,24605823,24519167,8.62000161e-05,20.6914,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,100,5,24605823,,,,MEMOUT,,MEMOUT guard: ~85322.2 MiB > 8853.2 MiB limit
+brute_force,hard,200,1,54868138,,,,TIMEOUT,,skipped: brute_force at n=200 exceeds 1800s limit
+backtracking,hard,200,1,54868138,,,,TIMEOUT,,skipped: backtracking at n=200 exceeds 1800s limit
+divide_conquer,hard,200,1,54868138,,,,TIMEOUT,,skipped: divide_conquer at n=200 exceeds 1800s limit
+greedy,hard,200,1,54868138,54788601,8.71000229e-05,20.4414,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,200,1,54868138,,,,MEMOUT,,MEMOUT guard: ~378633.4 MiB > 8792.8 MiB limit
+brute_force,hard,200,2,55281759,,,,TIMEOUT,,skipped: brute_force at n=200 exceeds 1800s limit
+backtracking,hard,200,2,55281759,,,,TIMEOUT,,skipped: backtracking at n=200 exceeds 1800s limit
+divide_conquer,hard,200,2,55281759,,,,TIMEOUT,,skipped: divide_conquer at n=200 exceeds 1800s limit
+greedy,hard,200,2,55281759,55398429,8.88000359e-05,20.6562,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,200,2,55281759,,,,MEMOUT,,MEMOUT guard: ~381487.7 MiB > 8754.8 MiB limit
+brute_force,hard,200,3,52898829,,,,TIMEOUT,,skipped: brute_force at n=200 exceeds 1800s limit
+backtracking,hard,200,3,52898829,,,,TIMEOUT,,skipped: backtracking at n=200 exceeds 1800s limit
+divide_conquer,hard,200,3,52898829,,,,TIMEOUT,,skipped: divide_conquer at n=200 exceeds 1800s limit
+greedy,hard,200,3,52898829,52512197,8.82000313e-05,20.4102,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,200,3,52898829,,,,MEMOUT,,MEMOUT guard: ~365043.6 MiB > 8727.9 MiB limit
+brute_force,hard,200,4,48026950,,,,TIMEOUT,,skipped: brute_force at n=200 exceeds 1800s limit
+backtracking,hard,200,4,48026950,,,,TIMEOUT,,skipped: backtracking at n=200 exceeds 1800s limit
+divide_conquer,hard,200,4,48026950,,,,TIMEOUT,,skipped: divide_conquer at n=200 exceeds 1800s limit
+greedy,hard,200,4,48026950,47786198,0.000125400024,20.4609,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,200,4,48026950,,,,MEMOUT,,MEMOUT guard: ~331423.8 MiB > 8721.4 MiB limit
+brute_force,hard,200,5,49213165,,,,TIMEOUT,,skipped: brute_force at n=200 exceeds 1800s limit
+backtracking,hard,200,5,49213165,,,,TIMEOUT,,skipped: backtracking at n=200 exceeds 1800s limit
+divide_conquer,hard,200,5,49213165,,,,TIMEOUT,,skipped: divide_conquer at n=200 exceeds 1800s limit
+greedy,hard,200,5,49213165,49158473,8.88999784e-05,20.2969,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,200,5,49213165,,,,MEMOUT,,MEMOUT guard: ~339609.6 MiB > 8703.3 MiB limit
+brute_force,hard,500,1,128271249,,,,TIMEOUT,,skipped: brute_force at n=500 exceeds 1800s limit
+backtracking,hard,500,1,128271249,,,,TIMEOUT,,skipped: backtracking at n=500 exceeds 1800s limit
+divide_conquer,hard,500,1,128271249,,,,TIMEOUT,,skipped: divide_conquer at n=500 exceeds 1800s limit
+greedy,hard,500,1,128271249,128193524,0.000252500002,20.6172,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,500,1,128271249,,,,MEMOUT,,MEMOUT guard: ~2206325.8 MiB > 8692.1 MiB limit
+brute_force,hard,500,2,126553298,,,,TIMEOUT,,skipped: brute_force at n=500 exceeds 1800s limit
+backtracking,hard,500,2,126553298,,,,TIMEOUT,,skipped: backtracking at n=500 exceeds 1800s limit
+divide_conquer,hard,500,2,126553298,,,,TIMEOUT,,skipped: divide_conquer at n=500 exceeds 1800s limit
+greedy,hard,500,2,126553298,126195089,0.000256399973,20.3789,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,500,2,126553298,,,,MEMOUT,,MEMOUT guard: ~2176776.2 MiB > 8687.9 MiB limit
+brute_force,hard,500,3,126292892,,,,TIMEOUT,,skipped: brute_force at n=500 exceeds 1800s limit
+backtracking,hard,500,3,126292892,,,,TIMEOUT,,skipped: backtracking at n=500 exceeds 1800s limit
+divide_conquer,hard,500,3,126292892,,,,TIMEOUT,,skipped: divide_conquer at n=500 exceeds 1800s limit
+greedy,hard,500,3,126292892,126340748,0.000254999963,20.6211,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,500,3,126292892,,,,MEMOUT,,MEMOUT guard: ~2172297.1 MiB > 8717.5 MiB limit
+brute_force,hard,500,4,126034465,,,,TIMEOUT,,skipped: brute_force at n=500 exceeds 1800s limit
+backtracking,hard,500,4,126034465,,,,TIMEOUT,,skipped: backtracking at n=500 exceeds 1800s limit
+divide_conquer,hard,500,4,126034465,,,,TIMEOUT,,skipped: divide_conquer at n=500 exceeds 1800s limit
+greedy,hard,500,4,126034465,126326249,0.000253000006,20.3711,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,500,4,126034465,,,,MEMOUT,,MEMOUT guard: ~2167852.0 MiB > 8726.9 MiB limit
+brute_force,hard,500,5,125302192,,,,TIMEOUT,,skipped: brute_force at n=500 exceeds 1800s limit
+backtracking,hard,500,5,125302192,,,,TIMEOUT,,skipped: backtracking at n=500 exceeds 1800s limit
+divide_conquer,hard,500,5,125302192,,,,TIMEOUT,,skipped: divide_conquer at n=500 exceeds 1800s limit
+greedy,hard,500,5,125302192,125008409,0.000253999955,20.4375,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,500,5,125302192,,,,MEMOUT,,MEMOUT guard: ~2155256.6 MiB > 8728.1 MiB limit
+brute_force,hard,1000,1,256471006,,,,TIMEOUT,,skipped: brute_force at n=1000 exceeds 1800s limit
+backtracking,hard,1000,1,256471006,,,,TIMEOUT,,skipped: backtracking at n=1000 exceeds 1800s limit
+divide_conquer,hard,1000,1,256471006,,,,TIMEOUT,,skipped: divide_conquer at n=1000 exceeds 1800s limit
+greedy,hard,1000,1,256471006,256617761,0.000526800053,20.7695,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,1000,1,256471006,,,,MEMOUT,,MEMOUT guard: ~8814038.5 MiB > 8715.9 MiB limit
+brute_force,hard,1000,2,256317924,,,,TIMEOUT,,skipped: brute_force at n=1000 exceeds 1800s limit
+backtracking,hard,1000,2,256317924,,,,TIMEOUT,,skipped: backtracking at n=1000 exceeds 1800s limit
+divide_conquer,hard,1000,2,256317924,,,,TIMEOUT,,skipped: divide_conquer at n=1000 exceeds 1800s limit
+greedy,hard,1000,2,256317924,256979119,0.000520600006,20.5039,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,1000,2,256317924,,,,MEMOUT,,MEMOUT guard: ~8808777.6 MiB > 8701.2 MiB limit
+brute_force,hard,1000,3,257501816,,,,TIMEOUT,,skipped: brute_force at n=1000 exceeds 1800s limit
+backtracking,hard,1000,3,257501816,,,,TIMEOUT,,skipped: backtracking at n=1000 exceeds 1800s limit
+divide_conquer,hard,1000,3,257501816,,,,TIMEOUT,,skipped: divide_conquer at n=1000 exceeds 1800s limit
+greedy,hard,1000,3,257501816,257839603,0.000528300006,20.6211,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,1000,3,257501816,,,,MEMOUT,,MEMOUT guard: ~8849463.9 MiB > 8688.9 MiB limit
+brute_force,hard,1000,4,256208558,,,,TIMEOUT,,skipped: brute_force at n=1000 exceeds 1800s limit
+backtracking,hard,1000,4,256208558,,,,TIMEOUT,,skipped: backtracking at n=1000 exceeds 1800s limit
+divide_conquer,hard,1000,4,256208558,,,,TIMEOUT,,skipped: divide_conquer at n=1000 exceeds 1800s limit
+greedy,hard,1000,4,256208558,256688284,0.000524999981,20.5352,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,1000,4,256208558,,,,MEMOUT,,MEMOUT guard: ~8805019.0 MiB > 8698.3 MiB limit
+brute_force,hard,1000,5,247684017,,,,TIMEOUT,,skipped: brute_force at n=1000 exceeds 1800s limit
+backtracking,hard,1000,5,247684017,,,,TIMEOUT,,skipped: backtracking at n=1000 exceeds 1800s limit
+divide_conquer,hard,1000,5,247684017,,,,TIMEOUT,,skipped: divide_conquer at n=1000 exceeds 1800s limit
+greedy,hard,1000,5,247684017,247972060,0.000535900006,20.6484,OK,,median of 5 repetitions (< 1s); best_item did not change result
+dynamic_prog,hard,1000,5,247684017,,,,MEMOUT,,MEMOUT guard: ~8512059.5 MiB > 8696.6 MiB limit
